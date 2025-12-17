@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <!-- icons -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+
+    <section>
+        <div class="container">
+            <div class="book-marker d-flex justify-content-center align-items-center py-5">
+                <h1>Bookmarker</h1>
+            </div>
+            <div id="form" class="inputs-section py-3">
+                <h2 class="text-center mt-4"><i class="fa-solid fa-bookmark" style="color: #3fa55c;"></i> Bookmark your favorite sites  <i class="fa-solid fa-bookmark" style="color: #b3ac4a;"></i></h2>
+                <div class="my-4">
+                    <label for="exampleFormControlInput1" class="form-label fw-bold"><i class="me-2 fa-solid fa-book-bookmark" style="color: #000000;"></i>Site Name</label>
+                    <input oninput="validateForm(this)" type="email" class="form-control name" id="siteName" placeholder="Bookmark Name">
+                    <div class="alert alert-danger py-1 mt-2 d-none">Site Name must be atleast 4 character</div>
+                </div>
+                <div class="my-4 urlfield">
+                    <label for="exampleFormControlInput1" class="form-label fw-bold"><i class="me-2 fa-solid fa-link" style="color: #000000;"></i>Site URL</label>
+                    <input oninput="validateForm(this)" type="email" class="form-control url" id="siteUrl" placeholder="Website URL">
+                    <div class="alert alert-danger py-1 mt-2 d-none">Site URL must be valid</div>
+                </div>
+                <div class="d-flex justify-content-center">
+                    <button onclick="addSite()" class="btn btn-warning px-5 py-2 fw-bold mb-3"  data-bs-toggle="modal" data-bs-target="#exampleModal">Submit</button>
+                </div>
+            </div>
+            <div class="tbl mt-4">
+                <div id="deleteAll" class="d-flex justify-content-center">
+                    <!-- here will button delete all gonna display -->
+                </div>
+                <table class="table">
+                    <thead>
+                        <tr>
+                        <th scope="col">Index</th>
+                        <th scope="col">Website Name</th>
+                        <th scope="col">Visit</th>
+                        <th scope="col">Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+</body>
+</html>
